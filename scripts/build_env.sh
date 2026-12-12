@@ -1442,7 +1442,7 @@ FIX_VNDK() {
     local EXTRACTED_FIRM_DIR="$1"
 
     if [[ "$STOCK_VNDK_VERSION" == 202* ]]; then
-        echo "- LLNDK ($STOCK_VNDK_VERSION), skipping FIX_VNDK."
+        echo "- LLNDK $STOCK_VNDK_VERSION, skipping FIX_VNDK."
         return 0
     fi
 
