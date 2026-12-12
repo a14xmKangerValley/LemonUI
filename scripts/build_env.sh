@@ -1440,6 +1440,12 @@ FIX_VNDK() {
     fi
 
     local EXTRACTED_FIRM_DIR="$1"
+
+    if [[ "$STOCK_VNDK_VERSION" == 202* ]]; then
+        echo "- LLNDK ($STOCK_VNDK_VERSION), skipping FIX_VNDK."
+        return 0
+    fi
+
     local TARGET_ROM_SYSTEM_EXT_DIR="$(GET_SYSTEM_EXT_DIR "$EXTRACTED_FIRM_DIR")"
 
     echo "Checking $STOCK_DEVICE and $TARGET_DEVICE VNDK version."
