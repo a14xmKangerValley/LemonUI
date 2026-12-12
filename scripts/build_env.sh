@@ -2899,12 +2899,7 @@ APPLY_CUSTOM_FEATURES() {
 	BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.product.device" "m2s"
 	BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.product.system.model" "SM-S947B"
 	BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.product.system.name" "m2sxxx"
-
-	if [ "$STOCK_DEVICE" != "A24-A15-A16" ]; then
-		BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.surface_flinger.has_wide_color_display" "true"
-		BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.surface_flinger.use_color_management" "true"
-	fi
-
+	
 	if [ "$STOCK_DEVICE" = "A24-A15-A16" ]; then
 		BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.midas.device" "a24"
 		BUILD_PROP "$EXTRACTED_FIRM_DIR" "system" "ro.factory.model" "SM-S711B"
